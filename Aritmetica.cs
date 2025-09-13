@@ -12,6 +12,16 @@ namespace Calculos
     internal class Aritmetica
     {
         /// <summary>
+        /// Tipo de conversão de Temperatura a executar.
+        /// </summary>
+        public enum ConversaoTemperatura
+        {
+            Nulo = 0,
+            CelciusFahrenheit,
+            FahrenheitCelcius
+        }
+
+        /// <summary>
         /// Operação Soma
         /// </summary>
         /// <returns>Retorna a soma de 2 números</returns>
@@ -27,6 +37,19 @@ namespace Calculos
         public int Subtrair(int x, int y)
         {
             return x - y;
+        }
+
+        public double ConverterTemperatura(ConversaoTemperatura conversao, double temperatura)
+        {
+            if (conversao == ConversaoTemperatura.CelciusFahrenheit)
+            { return (temperatura * 1.8000 + 32);
+            }
+            else if (conversao == ConversaoTemperatura.FahrenheitCelcius)
+            {
+                return ((temperatura - 32) / 1.8000);
+            }
+
+            return -1;
         }
 
     }
