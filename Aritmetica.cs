@@ -7,22 +7,12 @@ using System.Threading.Tasks;
 namespace Calculos
 {
     /// <summary>
-    /// Implementa operações aritméticas
+    /// Implementa operações aritméticas.
     /// </summary>
     internal static class Aritmetica
     {
         /// <summary>
-        /// Tipo de conversão de Temperatura a executar.
-        /// </summary>
-        public enum ConversaoTemperatura
-        {
-            Nulo = 0,
-            CelciusFahrenheit,
-            FahrenheitCelcius
-        }
-
-        /// <summary>
-        /// Operação Soma
+        /// Operação Soma.
         /// </summary>
         /// <returns>Retorna a soma de 2 números</returns>
         public static int Somar(int x, int y) 
@@ -31,26 +21,13 @@ namespace Calculos
         }
 
         /// <summary>
-        /// Operação Subtração
+        /// Operação Subtração.
         /// </summary>
         /// <returns>Retorna o resultado da subtração de dois números</returns>
         public static int Subtrair(int x, int y)
         {
             return x - y;
         }
-
-        public static double ConverterTemperatura(ConversaoTemperatura conversao, double temperatura)
-        {
-            if (conversao == ConversaoTemperatura.CelciusFahrenheit)
-            { return (temperatura * 1.8000 + 32);
-            }
-            else if (conversao == ConversaoTemperatura.FahrenheitCelcius)
-            {
-                return ((temperatura - 32) / 1.8000);
-            }
-
-            return -1;
-        }
-
+                
     }
 }
